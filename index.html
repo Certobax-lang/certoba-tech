@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CertobaTech — Equipamentos Geek &amp; Anime Aura Pro</title>
+  <meta
+    name="description"
+    content="Landing page conceitual da CertobaTech: headset gamer, projetor de aura, periféricos e action figures com efeitos visuais inspirados em animes."
+  />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Lucide Icons via CDN -->
+  <script defer src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Folha de Estilo Principal -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Header Fixo com Glassmorphism -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#ofertas" class="btn btn-primary header-cta">
+        <i data-lucide="sparkles" aria-hidden="true"></i>
+        <span>Garantir Kit</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#beneficios">Benefícios</a>
+        <a href="#modelos">Especificações</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="mobileNav"
+      >
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#beneficios" class="mobile-nav-link">Benefícios</a>
+      <a href="#modelos" class="mobile-nav-link">Especificações</a>
+      <a href="#avaliacoes" class="mobile-nav-link">Avaliações</a>
+      <a href="#faq" class="mobile-nav-link">FAQ</a>
+      <a href="#ofertas" class="btn btn-primary mobile-nav-cta">Garantir Kit</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="trust-badge" aria-label="Garantia conceitual de 12 meses">
+            <i data-lucide="shield-check" aria-hidden="true"></i>
+            <span>Garantia Conceitual CertobaTech • Troca Expressa</span>
+          </div>
+
+          <h1>
+            Transforme seu setup em um palco de anime com
+            <span class="accent-text">áudio imersivo e aura real</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Conheça o <strong>CertobaTech AuraLink Pro</strong>: headset sem fio de baixa latência,
+            projetor de energia luminosa e base reativa sincronizada para maratonas de anime,
+            ranking competitivo e colecionáveis com efeito FX.
+          </p>
+
+          <div class="hero-actions">
+            <button
+              type="button"
+              class="btn btn-primary btn-lg open-checkout-btn"
+              data-item="CertobaTech AuraLink Pro (Edição Hero)"
+              data-price="449.90"
+            >
+              <span>Comprar Agora</span>
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </button>
+            <a href="#modelos" class="btn btn-secondary btn-lg">
+              Explorar Modelos
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="aura-glow" aria-hidden="true"></div>
+          <!-- Ilustração vetorial nítida do produto principal com animação flutuante -->
+          <svg
+            class="product-illustration floating-anim"
+            viewBox="0 0 420 360"
+            role="img"
+            aria-label="Ilustração do headset gamer CertobaTech AuraLink Pro com núcleo luminoso azul elétrico"
+          >
+            <defs>
+              <linearGradient id="headbandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#334155" />
+                <stop offset="100%" stop-color="#0F172A" />
+              </linearGradient>
+              <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#3B82F6" />
+                <stop offset="100%" stop-color="#10B981" />
+              </linearGradient>
+              <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+                <feGaussianBlur stdDeviation="8" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <!-- Anéis de energia / projetor -->
+            <ellipse
+              cx="210"
+              cy="302"
+              rx="138"
+              ry="24"
+              fill="none"
+              stroke="url(#neonGrad)"
+              stroke-width="2.5"
+              opacity="0.65"
+            />
+            <ellipse
+              cx="210"
+              cy="302"
+              rx="92"
+              ry="14"
+              fill="none"
+              stroke="#3B82F6"
+              stroke-width="1.5"
+              stroke-dasharray="6 6"
+              opacity="0.8"
+            />
+
+            <!-- Arco do Headset -->
+            <path
+              d="M 105 185 C 105 68, 315 68, 315 185"
+              fill="none"
+              stroke="url(#headbandGrad)"
+              stroke-width="22"
+              stroke-linecap="round"
+            />
+            <path
+              d="M 118 178 C 118 85, 302 85, 302 178"
+              fill="none"
+              stroke="url(#neonGrad)"
+              stroke-width="3"
+              stroke-linecap="round"
+              filter="url(#softGlow)"
+            />
+
+            <!-- Earcup Esquerdo -->
+            <rect
+              x="76"
+              y="156"
+              width="58"
+              height="96"
+              rx="24"
+              fill="#1E293B"
+              stroke="#475569"
+              stroke-width="2"
+            />
+            <circle
+              cx="105"
+              cy="204"
+              r="16"
+              fill="#0F172A"
+              stroke="#3B82F6"
+              stroke-width="3"
+              filter="url(#softGlow)"
+            />
+
+            <!-- Earcup Direito -->
+            <rect
+              x="286"
+              y="156"
+              width="58"
+              height="96"
+              rx="24"
+              fill="#1E293B"
+              stroke="#475569"
+              stroke-width="2"
+            />
+            <circle
+              cx="315"
+              cy="204"
+              r="16"
+              fill="#0F172A"
+              stroke="#3B82F6"
+              stroke-width="3"
+              filter="url(#softGlow)"
+            />
+
+            <!-- Núcleo central de projeção de aura -->
+            <polygon
+              points="210,132 238,180 210,228 182,180"
+              fill="#0F172A"
+              stroke="url(#neonGrad)"
+              stroke-width="3"
+              filter="url(#softGlow)"
+            />
+            <circle cx="210" cy="180" r="10" fill="#3B82F6" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Barra de Prova Social -->
+    <section class="social-proof" aria-label="Destaque na mídia">
+      <div class="container social-proof-inner">
+        <span class="social-proof-label">Destaque na mídia</span>
+        <div class="press-logos">
+          <div class="press-logo" aria-label="Portal TechBrasil">
+            <i data-lucide="cpu" aria-hidden="true"></i>
+            <span>TechBrasil</span>
+          </div>
+          <div class="press-logo" aria-label="Portal InovaWeb">
+            <i data-lucide="globe" aria-hidden="true"></i>
+            <span>InovaWeb</span>
+          </div>
+          <div class="press-logo" aria-label="Portal BambuLab">
+            <i data-lucide="layers" aria-hidden="true"></i>
+            <span>BambuLab</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Benefícios -->
+    <section class="section" id="beneficios">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Diferenciais Técnicos</span>
+          <h2>Feito para quem vive cada frame e cada batida</h2>
+          <p>
+            Combinamos engenharia gamer, iluminação ambiente e detalhes inspirados na estética
+            japonesa moderna.
+          </p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="card benefit-card">
+            <div class="icon-box">
+              <i data-lucide="battery-charging" aria-hidden="true"></i>
+            </div>
+            <h3>Bateria de 48h</h3>
+            <p>
+              Autonomia estendida para sessões intensas sem interrupções e recarga rápida via USB-C
+              em poucos minutos.
+            </p>
+          </article>
+
+          <article class="card benefit-card">
+            <div class="icon-box">
+              <i data-lucide="waves" aria-hidden="true"></i>
+            </div>
+            <h3>Cancelamento Ativo por IA</h3>
+            <p>
+              Filtra ruídos de teclado mecânico, ventoinhas e ambiente externo para manter o foco em
+              diálogos e calls.
+            </p>
+          </article>
+
+          <article class="card benefit-card">
+            <div class="icon-box">
+              <i data-lucide="headphones" aria-hidden="true"></i>
+            </div>
+            <h3>Áudio Espacial 360°</h3>
+            <p>
+              Palco sonoro preciso que posiciona passos em jogos competitivos e trilhas orquestradas
+              com clareza cirúrgica.
+            </p>
+          </article>
+
+          <article class="card benefit-card">
+            <div class="icon-box">
+              <i data-lucide="droplets" aria-hidden="true"></i>
+            </div>
+            <h3>Resistência à Água IPX5</h3>
+            <p>
+              Proteção contra suor e respingos acidentais durante partidas longas, treinos leves ou
+              eventos ao ar livre.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Interativa de Cores / Modelos -->
+    <section class="section variants-section" id="modelos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Especificações &amp; Edições</span>
+          <h2>Escolha a variante que combina com o seu setup</h2>
+          <p>
+            Alterne entre as edições exclusivas da linha CertobaTech e veja os detalhes em tempo
+            real.
+          </p>
+        </div>
+
+        <div class="variant-switcher" role="tablist" aria-label="Variantes do produto">
+          <button
+            type="button"
+            class="variant-btn is-active"
+            role="tab"
+            aria-selected="true"
+            data-variant="cyber-blue"
+          >
+            <span class="swatch swatch-blue" aria-hidden="true"></span>
+            <span>Aura Azul Elétrico</span>
+          </button>
+
+          <button
+            type="button"
+            class="variant-btn"
+            role="tab"
+            aria-selected="false"
+            data-variant="mecha-emerald"
+          >
+            <span class="swatch swatch-emerald" aria-hidden="true"></span>
+            <span>Mecha Esmeralda FX</span>
+          </button>
+
+          <button
+            type="button"
+            class="variant-btn"
+            role="tab"
+            aria-selected="false"
+            data-variant="phantom-nova"
+          >
+            <span class="swatch swatch-violet" aria-hidden="true"></span>
+            <span>Phantom Nova Collectors</span>
+          </button>
+        </div>
+
+        <div class="card variant-showcase" id="variantShowcase" data-theme="cyber-blue">
+          <div class="variant-visual">
+            <div class="variant-orb" id="variantOrb" aria-hidden="true">
+              <i data-lucide="zap" aria-hidden="true"></i>
+            </div>
+            <span class="variant-tag" id="variantTag">Edição Principal • Baixa Latência 20ms</span>
+          </div>
+
+          <div class="variant-info">
+            <h3 id="variantTitle">CertobaTech Aura Azul Elétrico</h3>
+            <p id="variantDescription">
+              Headset com iluminação azul elétrico, projetor de partículas geométricas para mesa e
+              base magnética compatível com action figures de até 24 cm.
+            </p>
+
+            <ul class="variant-specs" id="variantSpecs">
+              <li>
+                <i data-lucide="check" aria-hidden="true"></i>
+                <span>Conexão Dual Mode: 2.4 GHz sem fio + Bluetooth 5.4</span>
+              </li>
+              <li>
+                <i data-lucide="check" aria-hidden="true"></i>
+                <span>Projetor de aura com 4 modos de cena inspirados em shonen</span>
+              </li>
+              <li>
+                <i data-lucide="check" aria-hidden="true"></i>
+                <span>Almofadas respiráveis em gel com isolamento acústico</span>
+              </li>
+            </ul>
+
+            <button
+              type="button"
+              class="btn btn-primary open-checkout-btn"
+              id="variantBuyBtn"
+              data-item="CertobaTech Aura Azul Elétrico"
+              data-price="449.90"
+            >
+              <span>Comprar Este Modelo</span>
+              <i data-lucide="shopping-bag" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Ofertas (3 Kits) -->
+    <section class="section" id="ofertas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Ofertas Conceituais</span>
+          <h2>Monte seu setup com condições especiais</h2>
+          <p>
+            Selecione o kit ideal para uso individual, duo gamer ou estação completa da família.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Kit Individual -->
+          <article class="card pricing-card">
+            <div class="pricing-header">
+              <span class="plan-label">Kit Individual</span>
+              <h3>Essencial Solo</h3>
+              <p>Ideal para quem quer começar com áudio imersivo e iluminação de mesa.</p>
+            </div>
+            <div class="price-box">
+              <span class="currency">R$</span>
+              <span class="price-value">449,90</span>
+            </div>
+            <ul class="pricing-features">
+              <li><i data-lucide="check" aria-hidden="true"></i> 1x Headset CertobaTech Pro</li>
+              <li><i data-lucide="check" aria-hidden="true"></i> 1x Mini Projetor de Aura</li>
+              <li><i data-lucide="check" aria-hidden="true"></i> Cabo USB-C trançado de 1,8m</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-secondary btn-block open-checkout-btn"
+              data-item="Kit Individual — Essencial Solo"
+              data-price="449.90"
+            >
+              Escolher Kit
+            </button>
+          </article>
+
+          <!-- Kit Duplo (Mais Vendido) -->
+          <article class="card pricing-card is-featured">
+            <div class="popular-badge">Mais Vendido</div>
+            <div class="pricing-header">
+              <span class="plan-label">Kit Duplo</span>
+              <h3>Duo Co-Op &amp; Anime</h3>
+              <p>Perfeito para dividir maratonas, partidas em dupla e destacar 2 colecionáveis.</p>
+            </div>
+            <div class="price-box">
+              <span class="currency">R$</span>
+              <span class="price-value">799,90</span>
+            </div>
+            <ul class="pricing-features">
+              <li><i data-lucide="check" aria-hidden="true"></i> 2x Headsets CertobaTech Pro</li>
+              <li><i data-lucide="check" aria-hidden="true"></i> 2x Projetores de Aura FX</li>
+              <li><i data-lucide="check" aria-hidden="true"></i> 1x Action Figure com efeito LED</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-primary btn-block open-checkout-btn"
+              data-item="Kit Duplo — Duo Co-Op & Anime"
+              data-price="799.90"
+            >
+              Comprar Agora
+            </button>
+          </article>
+
+          <!-- Kit Família -->
+          <article class="card pricing-card">
+            <div class="pricing-header">
+              <span class="plan-label">Kit Família</span>
+              <h3>Estação Completa</h3>
+              <p>Pacote expandido para salas, estúdios criativos e colecionadores exigentes.</p>
+            </div>
+            <div class="price-box">
+              <span class="currency">R$</span>
+              <span class="price-value">1.149,90</span>
+            </div>
+            <ul class="pricing-features">
+              <li><i data-lucide="check" aria-hidden="true"></i> 3x Headsets CertobaTech Pro</li>
+              <li><i data-lucide="check" aria-hidden="true"></i> 3x Projetores de Aura FX</li>
+              <li><i data-lucide="check" aria-hidden="true"></i> 2x Action Figures FX + Hub Gamer</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-secondary btn-block open-checkout-btn"
+              data-item="Kit Família — Estação Completa"
+              data-price="1149.90"
+            >
+              Escolher Kit
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos de Clientes -->
+    <section class="section testimonials-section" id="avaliacoes">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Avaliações da Comunidade</span>
+          <h2>Quem testou no setup aprovou</h2>
+          <p>Relatos fictícios criados para demonstrar prova social em páginas de produto.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="card testimonial-card">
+            <div class="stars" aria-label="Avaliação 5 de 5 estrelas">
+              <i data-lucide="star" class="star-filled" aria-hidden="true"></i>
+              <i data-lucide="star" class="star-filled" aria-hidden="true"></i>
+              <i data-lucide="star" class="star-filled" aria-hidden="true"></i>
+              <i data-lucide="star" class="star-filled" aria-hidden="true"></i>
+              <i data-lucide="star" class="star-filled" aria-hidden="true"></i>
+            </div>
+            <p class="testimonial-text">
+              “O cancelamento por IA abafa o som do teclado mecânico sem deixar a voz metálica, e o
+              projetor de aura deixa a estante de animes com outra presença.”
+            </p>
+            <div class="testimonial-author">
+              <div class="avatar" aria-hidden="true">RL</div>
+              <div>
+                <strong>Rafael Lima</strong>
+                <span>Streamer &amp; Colecionador</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card testimonial-card">
+            <div class="stars" aria-label="Avaliação 5 de 5 estrelas">
+              <i data-lucide="star" class="star-filled" aria-hidden="true"></i>
+              <i data-lucide="star" class="star-filled" aria-hidden="true"></i>
+              <i data-lucide="star" class="star-filled" aria-hidden="true"></i>
+              <i data-lucide="star" class="star-filled" aria-hidden="true"></i>
+              <i data-lucide="star" class="star-filled" aria-hidden="true"></i>
+            </div>
+            <p class="testimonial-text">
+              “Pegamos o Kit Duplo para jogar ranqueada e assistir episódios no fim de semana. A
+              bateria segura vários dias e o encaixe não pesa na cabeça.”
+            </p>
+            <div class="testimonial-author">
+              <div class="avatar avatar-alt" aria-hidden="true">CM</div>
+              <div>
+                <strong>Camila Mendes</strong>
+                <span>Designer UI &amp; Jogadora</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card testimonial-card">
+            <div class="stars" aria-label="Avaliação 5 de 5 estrelas">
+              <i data-lucide="star" class="star-filled" aria-hidden="true"></i>
+              <i data-lucide="star" class="star-filled" aria-hidden="true"></i>
+              <i data-lucide="star" class="star-filled" aria-hidden="true"></i>
+              <i data-lucide="star" class="star-filled" aria-hidden="true"></i>
+              <i data-lucide="star" class="star-filled" aria-hidden="true"></i>
+            </div>
+            <p class="testimonial-text">
+              “A separação de canais no áudio espacial ajuda muito a identificar direção em jogos de
+              ação, além de valorizar bastante as figuras na prateleira.”
+            </p>
+            <div class="testimonial-author">
+              <div class="avatar" aria-hidden="true">TH</div>
+              <div>
+                <strong>Thiago Hiroshi</strong>
+                <span>Desenvolvedor Front-End</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-eyebrow">Perguntas Frequentes</span>
+          <h2>Tire suas dúvidas antes de simular o pedido</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="card faq-item">
+            <button
+              type="button"
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-ans-1"
+            >
+              <span>Como funciona a garantia conceitual da CertobaTech?</span>
+              <i data-lucide="chevron-down" class="faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer" id="faq-ans-1" hidden>
+              <p>
+                Neste projeto de portfólio, todos os selos, prazos e políticas de troca são
+                simulados para representar uma oferta comercial realista e testável na interface.
+              </p>
+            </div>
+          </div>
+
+          <div class="card faq-item">
+            <button
+              type="button"
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-ans-2"
+            >
+              <span>Qual é a previsão de envio e logística simulada?</span>
+              <i data-lucide="chevron-down" class="faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer" id="faq-ans-2" hidden>
+              <p>
+                Em um cenário real de e-commerce, os pedidos são despachados em até 24 horas úteis
+                com rastreamento; aqui, o fluxo de compra ocorre inteiramente no navegador sem cobrança
+                ou envio real.
+              </p>
+            </div>
+          </div>
+
+          <div class="card faq-item">
+            <button
+              type="button"
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-ans-3"
+            >
+              <span>Os acessórios são compatíveis com PC, consoles e celulares?</span>
+              <i data-lucide="chevron-down" class="faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer" id="faq-ans-3" hidden>
+              <p>
+                Sim, a linha foi concebida com conexão sem fio de baixa latência, Bluetooth e
+                alimentação USB-C para integração com PCs, notebooks, consoles e smartphones.
+              </p>
+            </div>
+          </div>
+
+          <div class="card faq-item">
+            <button
+              type="button"
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-ans-4"
+            >
+              <span>É possível alterar a quantidade no carrinho antes de finalizar?</span>
+              <i data-lucide="chevron-down" class="faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer" id="faq-ans-4" hidden>
+              <p>
+                Sim. Ao clicar em qualquer botão de compra ou kit, o modal interativo permite
+                aumentar ou diminuir a quantidade e recalcula o total automaticamente via JavaScript.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Minimalista -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-wrap">
+        <span class="brand-logo">CertobaTech</span>
+        <p class="copyright">© 2026 CertobaTech. Todos os direitos reservados.</p>
+      </div>
+
+      <p class="portfolio-disclaimer">
+        Projeto conceitual desenvolvido para fins de portfólio.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Modal Interativo de Checkout Simulado -->
+  <div
+    class="modal-backdrop"
+    id="checkoutModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    hidden
+  >
+    <div class="card modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow">Checkout Interativo</span>
+          <h3 id="modalTitle">Resumo do Pedido</h3>
+        </div>
+        <button
+          type="button"
+          class="icon-btn"
+          id="closeModalBtn"
+          aria-label="Fechar modal de checkout"
+        >
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="modal-body" id="checkoutFormView">
+        <div class="selected-item-box">
+          <span class="item-label">Item selecionado</span>
+          <strong id="modalItemName">Kit Duplo — Duo Co-Op &amp; Anime</strong>
+          <span class="unit-price" id="modalUnitPrice">Unitário: R$ 799,90</span>
+        </div>
+
+        <div class="quantity-row">
+          <span class="qty-label" id="qtyLabel">Quantidade</span>
+          <div class="qty-controls" role="group" aria-labelledby="qtyLabel">
+            <button
+              type="button"
+              class="qty-btn"
+              id="decreaseQtyBtn"
+              aria-label="Diminuir quantidade"
+            >
+              <i data-lucide="minus" aria-hidden="true"></i>
+            </button>
+            <span class="qty-value" id="modalQtyValue">1</span>
+            <button
+              type="button"
+              class="qty-btn"
+              id="increaseQtyBtn"
+              aria-label="Aumentar quantidade"
+            >
+              <i data-lucide="plus" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="total-row">
+          <span>Total estimado</span>
+          <strong class="total-price" id="modalTotalPrice">R$ 799,90</strong>
+        </div>
+
+        <button type="button" class="btn btn-primary btn-block" id="confirmDemoOrderBtn">
+          <span>Finalizar Pedido Simulado</span>
+          <i data-lucide="check-circle-2" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="modal-body success-state" id="checkoutSuccessView" hidden>
+        <div class="success-icon-wrap" aria-hidden="true">
+          <i data-lucide="badge-check"></i>
+        </div>
+        <p class="success-message">
+          Demonstração de Projeto — Pedido Simulado com Sucesso
+        </p>
+        <p class="success-summary" id="successSummaryText"></p>
+        <button type="button" class="btn btn-secondary btn-block" id="newSimulationBtn">
+          Voltar à Página
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script Principal -->
+  <script src="js/script.js"></script>
+</body>
+</html>
